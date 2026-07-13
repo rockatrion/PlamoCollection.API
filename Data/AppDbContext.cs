@@ -12,6 +12,8 @@ namespace PruebaLogin.Data
 
         public DbSet<Usuario> Usuarios { get; set; }
 
+        public DbSet<ParametroSistema> ParametrosSistema { get; set; }
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
@@ -73,6 +75,22 @@ namespace PruebaLogin.Data
 
                 entity.HasIndex(e => e.Email)
                     .IsUnique();
+            });
+
+            modelBuilder.Entity<ParametroSistema>(entity =>
+            {
+                entity.ToTable("parametro_sistema");
+
+                entity.HasKey(e => e.Codigo);
+
+                entity.Property(e => e.Codigo).HasColumnName("codigo");
+                entity.Property(e => e.Valor).HasColumnName("valor");
+                entity.Property(e => e.TipoDato).HasColumnName("tipo_dato");
+                entity.Property(e => e.Encriptar).HasColumnName("encriptar");
+                entity.Property(e => e.Modificable).HasColumnName("modificable");
+                entity.Property(e => e.Descripcion).HasColumnName("descripcion");
+                entity.Property(e => e.FechaCreacion).HasColumnName("fecha_creacion");
+                entity.Property(e => e.FechaModificacion).HasColumnName("fecha_modificacion");
             });
         }
     }

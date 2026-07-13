@@ -109,3 +109,4 @@ F:\Proyecto\PlamoCollection\PruebaLogin\PruebaLogin\bin\Debug\net10.0\Swashbuckl
 F:\Proyecto\PlamoCollection\PruebaLogin\PruebaLogin\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 F:\Proyecto\PlamoCollection\PruebaLogin\PruebaLogin\obj\Debug\net10.0\PruebaLogin.MvcApplicationPartsAssemblyInfo.cs
 F:\Proyecto\PlamoCollection\PruebaLogin\PruebaLogin\bin\Debug\net10.0\BCrypt-Net-Next.dll
+F:\Proyecto\PlamoCollection\PruebaLogin\PruebaLogin\obj\Debug\net10.0\PruebaLogin.sourcelink.json

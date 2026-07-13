@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using PruebaLogin.Data;
+using PruebaLogin.Services;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -11,6 +13,8 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<ParametroService>();
+builder.Services.AddScoped<AuthService>();
 
 builder.Services.AddRazorPages();
 

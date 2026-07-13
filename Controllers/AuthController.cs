@@ -1,28 +1,32 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using PruebaLogin.Data;
+﻿
+using Microsoft.AspNetCore.Mvc;
+using PruebaLogin.Services;
 using PruebaLogin.DTOs;
 
 namespace PruebaLogin.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+   
+
     public class AuthController : ControllerBase
     {
-        private readonly AppDbContext _context;
+        //private readonly AppDbContext _context;
+        //private readonly ParametroService _parametroService;
+        private readonly AuthService _authService;
 
-        public AuthController(AppDbContext context)
+        public AuthController(AuthService authService)
         {
-            _context = context;
+            _authService = authService;
         }
-
-
+        /*
         [HttpPost("login")]
+
         public async Task<IActionResult> Login(LoginRequest request)
         {
             var usuario = await _context.Usuarios
                 .FirstOrDefaultAsync(x => x.Username == request.Username);
-
+            int limite = await _parametroService.GetInt("MAX_INTENTOS_LOGIN");
 
             if (usuario == null)
             {
@@ -42,8 +46,8 @@ namespace PruebaLogin.Controllers
             if (!passwordCorrecta)
             {
                 usuario.IntentosFallidos++;
-
-                if (usuario.IntentosFallidos >= 5)
+                
+                if (usuario.IntentosFallidos >= limite)
                 {
                     usuario.Bloqueado = "S";
                 }
@@ -65,6 +69,18 @@ namespace PruebaLogin.Controllers
                 usuario = usuario.Nombre
             });
 
+        }*/
+        [HttpPost("login")]
+        public async Task<IActionResult> Login(LoginRequest request)
+        {
+            var resultado = await _authService.Login(request);
+
+            if (!resultado.Exito)
+            {
+                return Unauthorized(resultado);
+            }
+
+            return Ok(resultado);
         }
     }
 }

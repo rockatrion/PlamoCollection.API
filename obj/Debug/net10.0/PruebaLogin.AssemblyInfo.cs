@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PruebaLogin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6571b6d5634947199e26e67c1ed7bd7c8273e9fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("PruebaLogin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PruebaLogin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
