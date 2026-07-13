@@ -1,0 +1,13 @@
+﻿@page
+@model PruebaLogin.Pages.PruebaModel
+
+<h1>Usuarios registrados</h1>
+
+@foreach (var usuario in Model.Usuarios)
+{
+    <p>
+        @usuario.IdUsuario -
+        @usuario.Username -
+        @usuario.Nombre
+    </p>
+}
