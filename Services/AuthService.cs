@@ -24,7 +24,6 @@ namespace PruebaLogin.Services
         {
             var usuario = await _context.Usuarios
                 .FirstOrDefaultAsync(x => x.Username == request.Username);
-            var token = _jwtService.GenerarToken(usuario.Username);
 
             if (usuario == null)
             {
@@ -35,14 +34,16 @@ namespace PruebaLogin.Services
                 };
             }
 
-            if (usuario.Bloqueado == "S")
+            var token = _jwtService.GenerarToken(usuario.Username);
+
+            if (usuario.Estado == "B")
             {
                 //throw new Exception("Usuario bloqueado");
                 return new LoginResponse
                 {
                     Exito = false,
                     Mensaje = "Usuario bloqueado",
-                    Intentos = usuario.IntentosFallidos
+                    Intentos = usuario.Intentos
                 };
             }
 
@@ -55,11 +56,11 @@ namespace PruebaLogin.Services
 
             if (!passwordCorrecta)
             {
-                usuario.IntentosFallidos++;
+                usuario.Intentos++;
 
-                if (usuario.IntentosFallidos >= limite)
+                if (usuario.Intentos >= limite)
                 {
-                    usuario.Bloqueado = "S";
+                    usuario.Estado = "B";
                 }
 
                 await _context.SaveChangesAsync();
@@ -71,13 +72,13 @@ namespace PruebaLogin.Services
                 {
                     Exito = false,
                     Mensaje = "Contraseña incorrecta",
-                    Intentos = usuario.IntentosFallidos
+                    Intentos = usuario.Intentos
                 };
             }
 
             usuario.FechaUltimoLogin = DateTime.UtcNow;//DateTime.Now;
-            usuario.IntentosFallidos = 0;
-            usuario.Bloqueado = "N";
+            usuario.Intentos = 0;
+            usuario.Estado = "A";
 
             await _context.SaveChangesAsync();
 
@@ -86,7 +87,7 @@ namespace PruebaLogin.Services
                 Exito = true,
                 Mensaje = "Login correcto",
                 Usuario = usuario.Nombre,
-                Intentos = usuario.IntentosFallidos,
+                Intentos = usuario.Intentos,
                 Token = token
             };
         }

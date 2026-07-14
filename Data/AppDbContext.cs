@@ -20,64 +20,70 @@ namespace PruebaLogin.Data
 
             modelBuilder.Entity<Usuario>(entity =>
             {
-                entity.ToTable("usuario");
+                entity.ToTable("seg_usuario");
 
-                entity.HasKey(e => e.IdUsuario);
+                entity.HasKey(e => e.Id);
 
-                entity.Property(e => e.IdUsuario)
-                    .HasColumnName("id_usuario")
+                entity.Property(e => e.Id)
+                    .HasColumnName("usr_id")
                     .ValueGeneratedOnAdd();
 
                 entity.Property(e => e.Username)
-                    .HasColumnName("username")
-                    .HasMaxLength(50)
+                    .HasColumnName("usr_username")
+                    .HasMaxLength(30)
+                    .IsRequired();
+
+                entity.Property(e => e.Nombre)
+                    .HasColumnName("usr_nombre")
+                    .HasMaxLength(100)
                     .IsRequired();
 
                 entity.Property(e => e.PasswordHash)
-                    .HasColumnName("password_hash")
+                    .HasColumnName("usr_password")
                     .HasMaxLength(255)
                     .IsRequired();
 
-                entity.Property(e => e.Email)
-                    .HasColumnName("email")
-                    .HasMaxLength(100);
-
-                entity.Property(e => e.Nombre)
-                    .HasColumnName("nombre")
-                    .HasMaxLength(100);
-
                 entity.Property(e => e.Estado)
-                    .HasColumnName("estado")
+                    .HasColumnName("usr_estado")
                     .HasMaxLength(1)
                     .HasDefaultValue("A")
                     .IsRequired();
 
-                entity.Property(e => e.FechaCreacion)
-                    .HasColumnName("fecha_creacion")
-                    .HasDefaultValueSql("CURRENT_TIMESTAMP")
+                entity.Property(e => e.Intentos)
+                    .HasColumnName("usr_estado")
+                    .HasDefaultValue((short)0)
                     .IsRequired();
+
+                entity.Property(e => e.FechaCreacion)
+                    .HasColumnName("usr_fec_creacion")
+                    .IsRequired();
+
+                entity.Property(e => e.UsuarioCreacion)
+                    .HasColumnName("usr_usu_creacion")
+                    .HasMaxLength(30)
+                    .IsRequired();
+
+                entity.Property(e => e.FechaModificacion)
+                    .HasColumnName("usr_fec_modificacion");
+
+                entity.Property(e => e.UsuarioModificacion)
+                    .HasColumnName("usr_usu_modificacion")
+                    .HasMaxLength(30);
+
+                entity.Property(e => e.Intentos)
+                   .HasColumnName("usr_intentos")
+                   .HasDefaultValue((short)0)
+                   .IsRequired();
 
                 entity.Property(e => e.FechaUltimoLogin)
-                    .HasColumnName("fecha_ultimo_login");
-
-                entity.Property(e => e.IntentosFallidos)
-                    .HasColumnName("intentos_fallidos")
-                    .HasDefaultValue(0);
-
-                entity.Property(e => e.Bloqueado)
-                    .HasColumnName("bloqueado")
-                    .HasMaxLength(1)
-                    .HasDefaultValue("N")
-                    .IsRequired();
+                    .HasColumnName("usr_fec_ultimo_login");
 
                 entity.HasIndex(e => e.Username)
-                    .IsUnique();
-
-                entity.HasIndex(e => e.Email)
-                    .IsUnique();
+                      .IsUnique();
             });
+     
 
-            modelBuilder.Entity<ParametroSistema>(entity =>
+        modelBuilder.Entity<ParametroSistema>(entity =>
             {
                 entity.ToTable("parametro_sistema");
 

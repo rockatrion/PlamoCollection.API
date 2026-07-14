@@ -1,26 +1,55 @@
-﻿namespace PruebaLogin.Models;
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
-using System.ComponentModel.DataAnnotations;
-
-public class Usuario
+namespace PruebaLogin.Models
 {
-    public long IdUsuario { get; set; }
+    [Table("seg_usuario")]
+    public class Usuario
+    {
+        [Key]
+        [Column("usr_id")]
+        public long Id { get; set; }
 
-    public string Username { get; set; } = null!;
+        [Required]
+        [MaxLength(30)]
+        [Column("usr_username")]
+        public string Username { get; set; } = string.Empty;
 
-    public string PasswordHash { get; set; } = null!;
+        [Required]
+        [MaxLength(100)]
+        [Column("usr_nombre")]
+        public string Nombre { get; set; } = string.Empty;
 
-    public string? Email { get; set; }
+        [Required]
+        [MaxLength(255)]
+        [Column("usr_password")]
+        public string PasswordHash { get; set; } = string.Empty;
 
-    public string? Nombre { get; set; }
+        [Required]
+        [MaxLength(1)]
+        [Column("usr_estado")]
+        public string Estado { get; set; } = "A";
 
-    public string Estado { get; set; } = "A";
+        [Column("usr_intentos")]
+        public short Intentos { get; set; } = 0;
 
-    public DateTime FechaCreacion { get; set; }
+        [Required]
+        [Column("usr_fec_creacion")]
+        public DateTime FechaCreacion { get; set; } = DateTime.UtcNow;
 
-    public DateTime? FechaUltimoLogin { get; set; }
+        [Required]
+        [MaxLength(30)]
+        [Column("usr_usu_creacion")]
+        public string UsuarioCreacion { get; set; } = "SYSTEM";
 
-    public int IntentosFallidos { get; set; }
+        [Column("usr_fec_modificacion")]
+        public DateTime? FechaModificacion { get; set; }
 
-    public string Bloqueado { get; set; } = "N";
+        [MaxLength(30)]
+        [Column("usr_usu_modificacion")]
+        public string? UsuarioModificacion { get; set; }
+
+        [Column("usr_fec_ultimo_login")]
+        public DateTime? FechaUltimoLogin { get; set; }
+    }
 }
