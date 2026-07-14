@@ -9,19 +9,22 @@ namespace PruebaLogin.Services
     {
         private readonly AppDbContext _context;
         private readonly ParametroService _parametroService;
+        private readonly JwtService _jwtService;
 
         public AuthService(
             AppDbContext context,
-            ParametroService parametroService)
+            ParametroService parametroService,
+            JwtService jwtService)
         {
             _context = context;
             _parametroService = parametroService;
+            _jwtService = jwtService;
         }
-
         public async Task<LoginResponse> Login(LoginRequest request)
         {
             var usuario = await _context.Usuarios
                 .FirstOrDefaultAsync(x => x.Username == request.Username);
+            var token = _jwtService.GenerarToken(usuario.Username);
 
             if (usuario == null)
             {
@@ -82,7 +85,9 @@ namespace PruebaLogin.Services
             {
                 Exito = true,
                 Mensaje = "Login correcto",
-                Usuario = usuario.Nombre
+                Usuario = usuario.Nombre,
+                Intentos = usuario.IntentosFallidos,
+                Token = token
             };
         }
     }

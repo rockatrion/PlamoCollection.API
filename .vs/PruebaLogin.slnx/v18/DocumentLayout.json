@@ -3,28 +3,40 @@
   "WorkspaceRootPath": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\services\\parametroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:services\\parametroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\pruebalogin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:pruebalogin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\services\\parametroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:services\\parametroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\pages\\prueba.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:pages\\prueba.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|f:\\proyecto\\plamocollection\\pruebalogin\\pruebalogin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7301021C-2E53-1FF9-FE2E-1C4D83B4E829}|PruebaLogin.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -63,14 +71,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "Services\\AuthService.cs",
-              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\AuthService.cs",
-              "RelativeToolTip": "Services\\AuthService.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAYwFgAAAABAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFsAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T23:12:03.945Z",
+              "WhenOpened": "2026-07-14T02:42:44.473Z",
               "EditorCaption": ""
             },
             {
@@ -81,27 +89,92 @@
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
               "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-13T09:04:53.638Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T02:40:53.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:02:46.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T23:12:03.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PruebaLogin.csproj",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
+              "RelativeDocumentMoniker": "PruebaLogin.csproj",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
+              "RelativeToolTip": "PruebaLogin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T08:39:29.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-13T08:40:32.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "LoginRequest.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\DTOs\\LoginRequest.cs",
               "RelativeDocumentMoniker": "DTOs\\LoginRequest.cs",
               "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\DTOs\\LoginRequest.cs",
               "RelativeToolTip": "DTOs\\LoginRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-13T09:03:47.14Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "ParametroService.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Services\\ParametroService.cs",
               "RelativeDocumentMoniker": "Services\\ParametroService.cs",
@@ -114,20 +187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:43:13.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
@@ -140,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "ParametroSistema.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Models\\ParametroSistema.cs",
               "RelativeDocumentMoniker": "Models\\ParametroSistema.cs",
@@ -153,20 +213,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PruebaLogin.csproj",
-              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
-              "RelativeDocumentMoniker": "PruebaLogin.csproj",
-              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
-              "RelativeToolTip": "PruebaLogin.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-07-13T08:39:29.675Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "Usuario.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Models\\Usuario.cs",
               "RelativeDocumentMoniker": "Models\\Usuario.cs",
@@ -174,11 +221,12 @@
               "RelativeToolTip": "Models\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:39:11.081Z"
+              "WhenOpened": "2026-07-13T08:39:11.081Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "Prueba.cshtml",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Pages\\Prueba.cshtml",
               "RelativeDocumentMoniker": "Pages\\Prueba.cshtml",
@@ -186,11 +234,12 @@
               "RelativeToolTip": "Pages\\Prueba.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-13T08:48:09.8Z"
+              "WhenOpened": "2026-07-13T08:48:09.8Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "Prueba.cshtml.cs",
               "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\Pages\\Prueba.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Prueba.cshtml.cs",
@@ -198,19 +247,8 @@
               "RelativeToolTip": "Pages\\Prueba.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:48:15.674Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-13T08:40:32.485Z"
+              "WhenOpened": "2026-07-13T08:48:15.674Z",
+              "EditorCaption": ""
             }
           ]
         }
