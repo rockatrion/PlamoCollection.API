@@ -984,11 +984,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
+      "projectUniqueName": "C:\\Users\\rocka\\source\\repos\\rockatrion\\PruebaLogin\\PruebaLogin.csproj",
       "projectName": "PruebaLogin",
-      "projectPath": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\PruebaLogin.csproj",
+      "projectPath": "C:\\Users\\rocka\\source\\repos\\rockatrion\\PruebaLogin\\PruebaLogin.csproj",
       "packagesPath": "C:\\Users\\rocka\\.nuget\\packages\\",
-      "outputPath": "F:\\Proyecto\\PlamoCollection\\PruebaLogin\\PruebaLogin\\obj\\",
+      "outputPath": "C:\\Users\\rocka\\source\\repos\\rockatrion\\PruebaLogin\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1066,7 +1066,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

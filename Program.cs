@@ -8,10 +8,19 @@ using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
 
+var connectionString = builder.Configuration.GetConnectionString("PostgreSQL");
+/*
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(
         builder.Configuration.GetConnectionString("PostgreSQL")
-    ));
+    ));*/
+
+
+
+Console.WriteLine($"CONEXIÓN ENCONTRADA: {connectionString}");
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(connectionString));
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
@@ -19,6 +28,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddScoped<ParametroService>();
 builder.Services.AddScoped<AuthService>();
 builder.Services.AddScoped<JwtService>();
+builder.Services.AddScoped<UsuarioService>();
 
 builder.Services.AddRazorPages();
 

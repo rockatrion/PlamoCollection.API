@@ -20,25 +20,26 @@ namespace PruebaLogin.Services
             _parametroService = parametroService;
             _jwtService = jwtService;
         }
+
+
         public async Task<LoginResponse> Login(LoginRequest request)
         {
             var usuario = await _context.Usuarios
                 .FirstOrDefaultAsync(x => x.Username == request.Username);
+
 
             if (usuario == null)
             {
                 return new LoginResponse
                 {
                     Exito = false,
-                    Mensaje = "Usuario no existe",
+                    Mensaje = "Usuario no existe"
                 };
             }
 
-            var token = _jwtService.GenerarToken(usuario.Username);
 
             if (usuario.Estado == "B")
             {
-                //throw new Exception("Usuario bloqueado");
                 return new LoginResponse
                 {
                     Exito = false,
@@ -47,27 +48,31 @@ namespace PruebaLogin.Services
                 };
             }
 
-            int limite = await _parametroService.GetInt("MAX_INTENTOS_LOGIN");
+
+            int limite = await _parametroService
+                .GetInt("MAX_INTENTOS_LOGIN");
+
 
             bool passwordCorrecta = BCrypt.Net.BCrypt.Verify(
                 request.Password,
                 usuario.PasswordHash
             );
 
+
             if (!passwordCorrecta)
             {
                 usuario.Intentos++;
+
 
                 if (usuario.Intentos >= limite)
                 {
                     usuario.Estado = "B";
                 }
 
+
                 await _context.SaveChangesAsync();
 
-                //throw new Exception(
-                //    $"Contraseña incorrecta. Intentos: {usuario.IntentosFallidos}/{limite}"
-                //);
+
                 return new LoginResponse
                 {
                     Exito = false,
@@ -76,11 +81,20 @@ namespace PruebaLogin.Services
                 };
             }
 
-            usuario.FechaUltimoLogin = DateTime.UtcNow;//DateTime.Now;
+
+            // Login correcto
+
             usuario.Intentos = 0;
             usuario.Estado = "A";
+            usuario.FechaUltimoLogin = DateTime.UtcNow;
+
 
             await _context.SaveChangesAsync();
+
+
+            // Generar token solamente después del password correcto
+            var token = _jwtService.GenerarToken(usuario.Username);
+
 
             return new LoginResponse
             {
